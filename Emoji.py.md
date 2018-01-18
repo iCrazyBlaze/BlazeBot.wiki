@@ -1,0 +1,1 @@
+**Emoji.py** is a cog currently only containing one command, `emotes`, which displays details on all the emoji available in the current server.
