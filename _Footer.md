@@ -1,1 +1,1 @@
-[**Discord API Docs**](http://discordapi.com) | [**BlazeBot Docs**](https://icrazyblaze.github.io/BlazeBot) | [**Python**](https://python.org/) | (c) 2017-2018
+[**Discord API Docs**](http://discordapi.com) | [**BlazeBot Docs**](https://icrazyblaze.github.io/BlazeBot) | [**Python**](https://python.org/)
