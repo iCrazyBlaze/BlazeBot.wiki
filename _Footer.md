@@ -1,0 +1,1 @@
+[**Discord API Docs**](http://discordapi.com) | [**BlazeBot Docs**](https://icrazyblaze.github.io/BlazeBot)
