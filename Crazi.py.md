@@ -4,8 +4,8 @@
 
 ### Commands:
 
-`consolemasterrace` - Displays the message: "[USER] is just plain stupid."
+`consolemasterrace` - Displays the message: **"[USER] is just plain stupid."**
 
-`pcmasterrace` - Displays the message: "[USER] Joined the dark side!! SUCK IT CONSOLE PEASANTS!!"
+`pcmasterrace` - Displays the message: **"[USER] Joined the dark side!! SUCK IT CONSOLE PEASANTS!!"**
 
-`harvster` - Displays the message: "Harvey is my hero!"
+`harvster` - Displays the message: **"Harvey is my hero!"**
