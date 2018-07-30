@@ -1,5 +1,5 @@
 ## BlazeBot Stats
-[![BlazeBot](https://img.shields.io/badge/BlazeBot%20version-1.5.5-brightgreen.svg)](https://icrazyblaze.github.io/BlazeBot)
+[![BlazeBot](https://img.shields.io/badge/BlazeBot%20version-1.6-brightgreen.svg)](https://icrazyblaze.github.io/BlazeBot)
 
 [![Discord.py](https://img.shields.io/pypi/v/discord.py.svg)](https://pypi.python.org/pypi/discord.py/)
 
